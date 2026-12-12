@@ -1,0 +1,33 @@
+# Build output
+build/
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# IDE
+.settings/
+.metadata/
+.vscode/
+.idea/
+*.launch
+.cproject
+.project
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / captures (keep small samples in docs/ instead)
+*.log
+*.sr
